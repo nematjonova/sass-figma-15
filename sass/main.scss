@@ -1,0 +1,199 @@
+@import 'nav';
+@import 'header';
+@import 'button';
+@import 'section';
+@import 'footer';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: Inter;
+}
+a{
+    text-decoration: none;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 120%;
+letter-spacing: 0%;
+color: #222831;
+}
+a:hover{
+    color: #19182580;
+}
+.pink1{
+    position: absolute;
+    margin-top: -122px;
+}
+h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 69px;
+color: black;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+span{
+font-weight: 700;
+font-style: Bold;
+font-size: 69px;
+color:#F85E9F ;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+p{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: #19182580;
+line-height: 160%;
+letter-spacing: 0%;
+
+}
+.world{
+    position: absolute;
+    margin-top: -828px;
+    z-index: -1;
+    margin-left: 620px;
+}
+.telegram{
+    position: absolute;
+    margin-top: -480px;
+    margin-left: 670px;
+}
+.peopl{
+    position: absolute;
+    margin-top: -180px;
+    margin-left: 1070px;
+}
+.top{
+    position: absolute;
+    margin-top: -340px;
+    margin-left: 1200px;
+}
+.triple{
+    position: absolute;
+    margin-top: -300px;
+    margin-left: 60px;
+}
+.yellow1{
+    position: absolute;
+    margin-top: -700px;
+    margin-left: 920px;
+    z-index: -1;
+
+}
+h4{
+color: #F85E9F;
+font-weight: 700;
+font-style: Bold;
+font-size: 23px;
+line-height: 120%;
+letter-spacing: 20%;
+text-transform: uppercase;
+
+}
+h3{
+color: #191825;
+font-weight: 700;
+font-style: Bold;
+font-size: 44px;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+h5{
+color: #191825;
+font-weight: 700;
+font-style: Bold;
+font-size: 28px;
+line-height: 120%;
+letter-spacing: 0%;
+
+
+}
+h6{
+color: #191825;
+font-weight: 700;
+font-style: Bold;
+font-size: 23px;
+line-height: 120%;
+letter-spacing: 0%;
+
+}
+.l img{
+    position: absolute;
+margin-top:-60px;
+}
+.stars{
+    position: absolute;
+    margin-top: -660px;
+    margin-left: 1350px;
+}
+.yellow2{
+    position: absolute;
+    margin-top: -700px;
+    z-index: -1;
+}
+.price{
+    position: absolute;
+    margin-top: -710px;
+    margin-left: 460px;
+}
+.sircle1{
+    position: absolute;
+    margin-top: -730px;
+    margin-left: 120px;
+}
+.sircle2{
+    position: absolute;
+    margin-top: -850px;
+    margin-left: 580px;
+}
+.sircle3{
+    position: absolute;
+    margin-top: -600px;
+    margin-left: 700px;
+}
+.sircle4{
+    position: absolute;
+    margin-top: -370px;
+    margin-left:590px;
+}
+.sircle5{
+    position: absolute;
+    margin-top: -510px;
+    margin-left: 500px;
+}
+.card99{
+    position: absolute;
+    margin-top: -520px;
+    margin-left: 1170px;
+}
+.city1{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 680px;
+}
+.city2{
+    position: absolute;
+    margin-top: 300px;
+    margin-left:800px;
+}
+.orange{
+    position: absolute;
+    margin-top: -60px;
+    margin-left: 835px;
+    z-index: -1;
+}
+.object{
+    position: absolute;
+    margin-left: 1342px;
+    margin-top: -700px;
+}

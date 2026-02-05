@@ -1,0 +1,17 @@
+nav{
+    padding: 36.5px 125px;
+    align-items: center;
+    display: flex;
+    gap: 160px;
+    justify-content: center;
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 64px;
+    }
+    .btn{
+        display: flex;
+        align-items: center;
+        gap: 35px;
+    }
+}

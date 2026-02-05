@@ -1,0 +1,40 @@
+header{
+    display: flex;
+    align-items: center;
+    padding: 112px 165px;
+    justify-content: center;
+    gap: 101px;
+    .headtext{
+        display: flex;
+        flex-direction: column;
+        gap: 43px;
+        .btn{
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+    }
+}
+.brend{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80.1px;
+    padding: 128px 165px;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 129px 195px;
+    .maintext{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .mainimg{
+        display: flex;
+        align-items: center;
+
+    }
+}
